@@ -1,0 +1,4 @@
+body { margin: 0; background: #0a0e1c; color: #f0f2fb; font: 17px/1.6 system-ui, sans-serif; }
+header, main, footer { max-width: 720px; margin: 0 auto; padding: 22px 24px; }
+header { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; } nav { display: flex; gap: 18px; }
+a { color: #c9b2ff; } h1 { font-size: 2rem; line-height: 1.2; } h2 { font-size: 1.15rem; margin: 30px 0 4px; } p, ul { margin: 8px 0; } li { margin: 5px 0; } footer { color: #b3bad6; font-size: .9rem; }
